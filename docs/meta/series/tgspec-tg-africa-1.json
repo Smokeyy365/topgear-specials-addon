@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-africa-1",
+		"type": "series",
+		"name": "Top Gear: Africa Special (Part 1)",
+		"poster": "https://episodes.metahub.space/tt1628033/19/6/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "The hunt for the true source of the Nile begins, in £1,500 second-hand estate cars across Uganda, Rwanda and Tanzania. Part 1 of 2.",
+		"releaseInfo": "2013",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:19:6",
+				"title": "Top Gear: Africa Special (Part 1)",
+				"season": 1,
+				"episode": 1,
+				"released": "2013-03-03T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/19/6/w780.jpg",
+				"overview": "The hunt for the true source of the Nile begins, in £1,500 second-hand estate cars across Uganda, Rwanda and Tanzania. Part 1 of 2."
+			}
+		]
+	}
+}

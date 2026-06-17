@@ -1,0 +1,39 @@
+{
+	"id": "com.smokeyy365.topgearspecials",
+	"version": "1.0.0",
+	"name": "Top Gear & Grand Tour Specials",
+	"description": "A hand-curated catalog of the Top Gear and Grand Tour specials — the big foreign adventures, the festive one-offs, and every Grand Tour special. Browse them as tidy lists; playback is left to your existing stream addons via each special's real IMDb episode id.",
+	"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+	"background": "https://images.metahub.space/background/medium/tt5712554/img",
+	"resources": [
+		"catalog",
+		"meta"
+	],
+	"types": [
+		"series"
+	],
+	"idPrefixes": [
+		"tgspec-"
+	],
+	"catalogs": [
+		{
+			"type": "series",
+			"id": "adventure",
+			"name": "Top Gear — Adventure Specials"
+		},
+		{
+			"type": "series",
+			"id": "other",
+			"name": "Top Gear — Other Specials"
+		},
+		{
+			"type": "series",
+			"id": "grand-tour",
+			"name": "The Grand Tour — Specials"
+		}
+	],
+	"behaviorHints": {
+		"configurable": false,
+		"configurationRequired": false
+	}
+}

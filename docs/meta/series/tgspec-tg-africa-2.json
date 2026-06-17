@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-africa-2",
+		"type": "series",
+		"name": "Top Gear: Africa Special (Part 2)",
+		"poster": "https://episodes.metahub.space/tt1628033/19/7/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "The conclusion of the search for the source of the Nile, as the trio's battered estates push deeper into the African wilderness. Part 2 of 2.",
+		"releaseInfo": "2013",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:19:7",
+				"title": "Top Gear: Africa Special (Part 2)",
+				"season": 1,
+				"episode": 1,
+				"released": "2013-03-10T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/19/7/w780.jpg",
+				"overview": "The conclusion of the search for the source of the Nile, as the trio's battered estates push deeper into the African wilderness. Part 2 of 2."
+			}
+		]
+	}
+}

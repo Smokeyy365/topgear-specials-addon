@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-polar",
+		"type": "series",
+		"name": "Top Gear: Polar Special",
+		"poster": "https://images.metahub.space/background/medium/tt1628033/img",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A race to the magnetic North Pole: Jeremy and James in a modified Toyota Hilux against Richard on a dog sled — the first time a car has ever been driven to the Pole.",
+		"releaseInfo": "2007",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:155",
+				"title": "Top Gear: Polar Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2007-07-25T00:00:00.000Z",
+				"thumbnail": "https://images.metahub.space/background/medium/tt1628033/img",
+				"overview": "A race to the magnetic North Pole: Jeremy and James in a modified Toyota Hilux against Richard on a dog sled — the first time a car has ever been driven to the Pole."
+			}
+		]
+	}
+}

@@ -1,0 +1,116 @@
+{
+	"metas": [
+		{
+			"id": "tgspec-gt-seamen",
+			"type": "series",
+			"name": "The Grand Tour: Seamen",
+			"poster": "https://episodes.metahub.space/tt5712554/4/1/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "Clarkson, Hammond and May swap cars for boats on a treacherous 500-mile journey up the Mekong through Cambodia and Vietnam.",
+			"releaseInfo": "2019",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-massive-hunt",
+			"type": "series",
+			"name": "The Grand Tour: A Massive Hunt",
+			"poster": "https://episodes.metahub.space/tt5712554/4/2/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A treasure hunt across Madagascar in heavily modified cars, over some of the worst roads on Earth.",
+			"releaseInfo": "2020",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-lochdown",
+			"type": "series",
+			"name": "The Grand Tour: Lochdown",
+			"poster": "https://episodes.metahub.space/tt5712554/4/3/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A tour of Scotland in cars built by Britain — a love-letter to forgotten and defunct British marques.",
+			"releaseInfo": "2021",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-carnage",
+			"type": "series",
+			"name": "The Grand Tour: Carnage a Trois",
+			"poster": "https://episodes.metahub.space/tt5712554/4/4/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A celebration of French motoring across France and Wales in cars from Citroën, Renault and Peugeot.",
+			"releaseInfo": "2021",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-scandi",
+			"type": "series",
+			"name": "The Grand Tour: A Scandi Flick",
+			"poster": "https://episodes.metahub.space/tt5712554/5/1/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A rally-inspired adventure across Norway and into the Arctic Circle in rally-bred road cars.",
+			"releaseInfo": "2022",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-eurocrash",
+			"type": "series",
+			"name": "The Grand Tour: Eurocrash",
+			"poster": "https://episodes.metahub.space/tt5712554/5/2/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A 1,400-mile dash across Central and Eastern Europe — Poland, Slovakia, Hungary and Slovenia — in cheap fast estates.",
+			"releaseInfo": "2023",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-sand-job",
+			"type": "series",
+			"name": "The Grand Tour: Sand Job",
+			"poster": "https://episodes.metahub.space/tt5712554/5/3/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "A Dakar-inspired crossing of Mauritania and the Sahara in budget rally cars.",
+			"releaseInfo": "2024",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-gt-one-for-the-road",
+			"type": "series",
+			"name": "The Grand Tour: One for the Road",
+			"poster": "https://episodes.metahub.space/tt5712554/6/1/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt5712554/img",
+			"description": "The final adventure — a farewell journey through Zimbabwe in the cars the trio always wanted, closing out the show for good.",
+			"releaseInfo": "2024",
+			"genres": [
+				"The Grand Tour",
+				"Specials"
+			]
+		}
+	]
+}

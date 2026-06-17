@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-gt-massive-hunt",
+		"type": "series",
+		"name": "The Grand Tour: A Massive Hunt",
+		"poster": "https://episodes.metahub.space/tt5712554/4/2/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt5712554/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A treasure hunt across Madagascar in heavily modified cars, over some of the worst roads on Earth.",
+		"releaseInfo": "2020",
+		"genres": [
+			"The Grand Tour",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt5712554:4:2",
+				"title": "The Grand Tour: A Massive Hunt",
+				"season": 1,
+				"episode": 1,
+				"released": "2020-12-18T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt5712554/4/2/w780.jpg",
+				"overview": "A treasure hunt across Madagascar in heavily modified cars, over some of the worst roads on Earth."
+			}
+		]
+	}
+}

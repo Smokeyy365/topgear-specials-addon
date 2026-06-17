@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-burma-1",
+		"type": "series",
+		"name": "Top Gear: Burma Special (Part 1)",
+		"poster": "https://episodes.metahub.space/tt1628033/21/6/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "The trio buy cheap lorries and attempt to drive them across Burma (Myanmar) and into Thailand. Part 1 of 2.",
+		"releaseInfo": "2014",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:21:6",
+				"title": "Top Gear: Burma Special (Part 1)",
+				"season": 1,
+				"episode": 1,
+				"released": "2014-03-09T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/21/6/w780.jpg",
+				"overview": "The trio buy cheap lorries and attempt to drive them across Burma (Myanmar) and into Thailand. Part 1 of 2."
+			}
+		]
+	}
+}

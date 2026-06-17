@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-burma-2",
+		"type": "series",
+		"name": "Top Gear: Burma Special (Part 2)",
+		"poster": "https://episodes.metahub.space/tt1628033/21/7/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "The journey ends with the famous challenge to build a bridge over the River Kwai. Part 2 of 2.",
+		"releaseInfo": "2014",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:21:7",
+				"title": "Top Gear: Burma Special (Part 2)",
+				"season": 1,
+				"episode": 1,
+				"released": "2014-03-16T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/21/7/w780.jpg",
+				"overview": "The journey ends with the famous challenge to build a bridge over the River Kwai. Part 2 of 2."
+			}
+		]
+	}
+}

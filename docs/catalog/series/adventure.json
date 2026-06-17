@@ -1,0 +1,186 @@
+{
+	"metas": [
+		{
+			"id": "tgspec-tg-usa",
+			"type": "series",
+			"name": "Top Gear: US Special",
+			"poster": "https://episodes.metahub.space/tt1628033/9/3/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "Given $1,000 each to buy a used car in Miami, Jeremy, Richard and James drive across the Deep South to New Orleans — enduring rigged challenges, a near-riot in Alabama and the infamous slogan-painting stunt.",
+			"releaseInfo": "2007",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-polar",
+			"type": "series",
+			"name": "Top Gear: Polar Special",
+			"poster": "https://images.metahub.space/background/medium/tt1628033/img",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "A race to the magnetic North Pole: Jeremy and James in a modified Toyota Hilux against Richard on a dog sled — the first time a car has ever been driven to the Pole.",
+			"releaseInfo": "2007",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-botswana",
+			"type": "series",
+			"name": "Top Gear: Botswana Special",
+			"poster": "https://episodes.metahub.space/tt1628033/10/4/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "Armed with cheap second-hand cars and no 4x4s, the trio attempt to cross Botswana — including the Makgadikgadi salt pans. Birthplace of Hammond's beloved Opel Kadett, Oliver.",
+			"releaseInfo": "2007",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-vietnam",
+			"type": "series",
+			"name": "Top Gear: Vietnam Special",
+			"poster": "https://episodes.metahub.space/tt1628033/12/8/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "Given roughly the price of a motorbike, the presenters travel the length of Vietnam from Saigon to Ha Long Bay — forced onto two wheels rather than four.",
+			"releaseInfo": "2008",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-bolivia",
+			"type": "series",
+			"name": "Top Gear: Bolivia Special",
+			"poster": "https://episodes.metahub.space/tt1628033/14/6/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "From the Bolivian rainforest to the world's most dangerous road and up to 15,000 feet, the trio battle brutal jungle and altitude in three cheap 4x4s.",
+			"releaseInfo": "2009",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-middle-east",
+			"type": "series",
+			"name": "Top Gear: Middle East Special",
+			"poster": "https://episodes.metahub.space/tt1628033/0/41/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "Following the route of the Three Wise Men, the presenters drive cheap convertibles from Iraq through Syria and Jordan to Bethlehem.",
+			"releaseInfo": "2010",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-india",
+			"type": "series",
+			"name": "Top Gear: India Special",
+			"poster": "https://episodes.metahub.space/tt1628033/0/44/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "An official 'trade mission' across India in three classic British cars, complete with a disastrous trouser-press demonstration and a leaking party train.",
+			"releaseInfo": "2011",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-africa-1",
+			"type": "series",
+			"name": "Top Gear: Africa Special (Part 1)",
+			"poster": "https://episodes.metahub.space/tt1628033/19/6/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "The hunt for the true source of the Nile begins, in £1,500 second-hand estate cars across Uganda, Rwanda and Tanzania. Part 1 of 2.",
+			"releaseInfo": "2013",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-africa-2",
+			"type": "series",
+			"name": "Top Gear: Africa Special (Part 2)",
+			"poster": "https://episodes.metahub.space/tt1628033/19/7/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "The conclusion of the search for the source of the Nile, as the trio's battered estates push deeper into the African wilderness. Part 2 of 2.",
+			"releaseInfo": "2013",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-burma-1",
+			"type": "series",
+			"name": "Top Gear: Burma Special (Part 1)",
+			"poster": "https://episodes.metahub.space/tt1628033/21/6/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "The trio buy cheap lorries and attempt to drive them across Burma (Myanmar) and into Thailand. Part 1 of 2.",
+			"releaseInfo": "2014",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-burma-2",
+			"type": "series",
+			"name": "Top Gear: Burma Special (Part 2)",
+			"poster": "https://episodes.metahub.space/tt1628033/21/7/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "The journey ends with the famous challenge to build a bridge over the River Kwai. Part 2 of 2.",
+			"releaseInfo": "2014",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-patagonia-1",
+			"type": "series",
+			"name": "Top Gear: Patagonia Special (Part 1)",
+			"poster": "https://episodes.metahub.space/tt1628033/0/68/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "A road trip through Patagonia in V8 sports cars, taking in the Andes and Tierra del Fuego. Part 1 of 2.",
+			"releaseInfo": "2014",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-patagonia-2",
+			"type": "series",
+			"name": "Top Gear: Patagonia Special (Part 2)",
+			"poster": "https://episodes.metahub.space/tt1628033/0/69/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "The trip descends into chaos amid a number-plate controversy that forces the team to flee Argentina. Part 2 of 2.",
+			"releaseInfo": "2014",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-bond",
+		"type": "series",
+		"name": "Top Gear: 50 Years of Bond Cars",
+		"poster": "https://images.metahub.space/background/medium/tt1628033/img",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A celebration of five decades of James Bond vehicles, with stunts, interviews and the cars that defined 007.",
+		"releaseInfo": "2012",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:51",
+				"title": "Top Gear: 50 Years of Bond Cars",
+				"season": 1,
+				"episode": 1,
+				"released": "2012-10-29T00:00:00.000Z",
+				"thumbnail": "https://images.metahub.space/background/medium/tt1628033/img",
+				"overview": "A celebration of five decades of James Bond vehicles, with stunts, interviews and the cars that defined 007."
+			}
+		]
+	}
+}

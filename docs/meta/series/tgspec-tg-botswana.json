@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-botswana",
+		"type": "series",
+		"name": "Top Gear: Botswana Special",
+		"poster": "https://episodes.metahub.space/tt1628033/10/4/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "Armed with cheap second-hand cars and no 4x4s, the trio attempt to cross Botswana — including the Makgadikgadi salt pans. Birthplace of Hammond's beloved Opel Kadett, Oliver.",
+		"releaseInfo": "2007",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:10:4",
+				"title": "Top Gear: Botswana Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2007-11-04T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/10/4/w780.jpg",
+				"overview": "Armed with cheap second-hand cars and no 4x4s, the trio attempt to cross Botswana — including the Makgadikgadi salt pans. Birthplace of Hammond's beloved Opel Kadett, Oliver."
+			}
+		]
+	}
+}

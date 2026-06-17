@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-worst-car",
+		"type": "series",
+		"name": "Top Gear: The Worst Car in the History of the World",
+		"poster": "https://images.metahub.space/poster/medium/tt2540072/img",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "Jeremy and James embark on a one-off quest to crown the single worst car ever made.",
+		"releaseInfo": "2012",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:203",
+				"title": "Top Gear: The Worst Car in the History of the World",
+				"season": 1,
+				"episode": 1,
+				"released": "2012-11-19T00:00:00.000Z",
+				"thumbnail": "https://images.metahub.space/poster/medium/tt2540072/img",
+				"overview": "Jeremy and James embark on a one-off quest to crown the single worst car ever made."
+			}
+		]
+	}
+}

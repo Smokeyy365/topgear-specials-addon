@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-winter-olympics",
+		"type": "series",
+		"name": "Top Gear: Winter Olympics Special",
+		"poster": "https://episodes.metahub.space/tt1628033/7/7/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A one-off of Top Gear winter games — bobsleigh against a car, a car ski-jump long jump and a biathlon with a rally car.",
+		"releaseInfo": "2006",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:7:7",
+				"title": "Top Gear: Winter Olympics Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2006-02-12T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/7/7/w780.jpg",
+				"overview": "A one-off of Top Gear winter games — bobsleigh against a car, a car ski-jump long jump and a biathlon with a rally car."
+			}
+		]
+	}
+}

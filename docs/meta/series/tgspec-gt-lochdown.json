@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-gt-lochdown",
+		"type": "series",
+		"name": "The Grand Tour: Lochdown",
+		"poster": "https://episodes.metahub.space/tt5712554/4/3/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt5712554/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A tour of Scotland in cars built by Britain — a love-letter to forgotten and defunct British marques.",
+		"releaseInfo": "2021",
+		"genres": [
+			"The Grand Tour",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt5712554:4:3",
+				"title": "The Grand Tour: Lochdown",
+				"season": 1,
+				"episode": 1,
+				"released": "2021-07-30T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt5712554/4/3/w780.jpg",
+				"overview": "A tour of Scotland in cars built by Britain — a love-letter to forgotten and defunct British marques."
+			}
+		]
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-patagonia-1",
+		"type": "series",
+		"name": "Top Gear: Patagonia Special (Part 1)",
+		"poster": "https://episodes.metahub.space/tt1628033/0/68/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A road trip through Patagonia in V8 sports cars, taking in the Andes and Tierra del Fuego. Part 1 of 2.",
+		"releaseInfo": "2014",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:68",
+				"title": "Top Gear: Patagonia Special (Part 1)",
+				"season": 1,
+				"episode": 1,
+				"released": "2014-12-27T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/0/68/w780.jpg",
+				"overview": "A road trip through Patagonia in V8 sports cars, taking in the Andes and Tierra del Fuego. Part 1 of 2."
+			}
+		]
+	}
+}

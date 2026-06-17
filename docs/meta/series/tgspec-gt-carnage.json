@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-gt-carnage",
+		"type": "series",
+		"name": "The Grand Tour: Carnage a Trois",
+		"poster": "https://episodes.metahub.space/tt5712554/4/4/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt5712554/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A celebration of French motoring across France and Wales in cars from Citroën, Renault and Peugeot.",
+		"releaseInfo": "2021",
+		"genres": [
+			"The Grand Tour",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt5712554:4:4",
+				"title": "The Grand Tour: Carnage a Trois",
+				"season": 1,
+				"episode": 1,
+				"released": "2021-12-17T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt5712554/4/4/w780.jpg",
+				"overview": "A celebration of French motoring across France and Wales in cars from Citroën, Renault and Peugeot."
+			}
+		]
+	}
+}

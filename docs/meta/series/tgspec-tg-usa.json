@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-usa",
+		"type": "series",
+		"name": "Top Gear: US Special",
+		"poster": "https://episodes.metahub.space/tt1628033/9/3/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "Given $1,000 each to buy a used car in Miami, Jeremy, Richard and James drive across the Deep South to New Orleans — enduring rigged challenges, a near-riot in Alabama and the infamous slogan-painting stunt.",
+		"releaseInfo": "2007",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:9:3",
+				"title": "Top Gear: US Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2007-02-11T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/9/3/w780.jpg",
+				"overview": "Given $1,000 each to buy a used car in Miami, Jeremy, Richard and James drive across the Deep South to New Orleans — enduring rigged challenges, a near-riot in Alabama and the infamous slogan-painting stunt."
+			}
+		]
+	}
+}

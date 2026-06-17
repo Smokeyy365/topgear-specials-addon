@@ -1,0 +1,46 @@
+{
+	"metas": [
+		{
+			"id": "tgspec-tg-winter-olympics",
+			"type": "series",
+			"name": "Top Gear: Winter Olympics Special",
+			"poster": "https://episodes.metahub.space/tt1628033/7/7/w780.jpg",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "A one-off of Top Gear winter games — bobsleigh against a car, a car ski-jump long jump and a biathlon with a rally car.",
+			"releaseInfo": "2006",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-bond",
+			"type": "series",
+			"name": "Top Gear: 50 Years of Bond Cars",
+			"poster": "https://images.metahub.space/background/medium/tt1628033/img",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "A celebration of five decades of James Bond vehicles, with stunts, interviews and the cars that defined 007.",
+			"releaseInfo": "2012",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		},
+		{
+			"id": "tgspec-tg-worst-car",
+			"type": "series",
+			"name": "Top Gear: The Worst Car in the History of the World",
+			"poster": "https://images.metahub.space/poster/medium/tt2540072/img",
+			"posterShape": "landscape",
+			"background": "https://images.metahub.space/background/medium/tt1628033/img",
+			"description": "Jeremy and James embark on a one-off quest to crown the single worst car ever made.",
+			"releaseInfo": "2012",
+			"genres": [
+				"Top Gear",
+				"Specials"
+			]
+		}
+	]
+}

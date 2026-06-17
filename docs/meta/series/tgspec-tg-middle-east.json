@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-middle-east",
+		"type": "series",
+		"name": "Top Gear: Middle East Special",
+		"poster": "https://episodes.metahub.space/tt1628033/0/41/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "Following the route of the Three Wise Men, the presenters drive cheap convertibles from Iraq through Syria and Jordan to Bethlehem.",
+		"releaseInfo": "2010",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:41",
+				"title": "Top Gear: Middle East Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2010-12-26T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/0/41/w780.jpg",
+				"overview": "Following the route of the Three Wise Men, the presenters drive cheap convertibles from Iraq through Syria and Jordan to Bethlehem."
+			}
+		]
+	}
+}

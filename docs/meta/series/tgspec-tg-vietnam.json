@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-vietnam",
+		"type": "series",
+		"name": "Top Gear: Vietnam Special",
+		"poster": "https://episodes.metahub.space/tt1628033/12/8/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "Given roughly the price of a motorbike, the presenters travel the length of Vietnam from Saigon to Ha Long Bay — forced onto two wheels rather than four.",
+		"releaseInfo": "2008",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:12:8",
+				"title": "Top Gear: Vietnam Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2008-12-28T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/12/8/w780.jpg",
+				"overview": "Given roughly the price of a motorbike, the presenters travel the length of Vietnam from Saigon to Ha Long Bay — forced onto two wheels rather than four."
+			}
+		]
+	}
+}

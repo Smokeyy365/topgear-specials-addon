@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-gt-scandi",
+		"type": "series",
+		"name": "The Grand Tour: A Scandi Flick",
+		"poster": "https://episodes.metahub.space/tt5712554/5/1/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt5712554/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A rally-inspired adventure across Norway and into the Arctic Circle in rally-bred road cars.",
+		"releaseInfo": "2022",
+		"genres": [
+			"The Grand Tour",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt5712554:5:1",
+				"title": "The Grand Tour: A Scandi Flick",
+				"season": 1,
+				"episode": 1,
+				"released": "2022-09-16T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt5712554/5/1/w780.jpg",
+				"overview": "A rally-inspired adventure across Norway and into the Arctic Circle in rally-bred road cars."
+			}
+		]
+	}
+}

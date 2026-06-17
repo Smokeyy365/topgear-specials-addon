@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-tg-india",
+		"type": "series",
+		"name": "Top Gear: India Special",
+		"poster": "https://episodes.metahub.space/tt1628033/0/44/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt1628033/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "An official 'trade mission' across India in three classic British cars, complete with a disastrous trouser-press demonstration and a leaking party train.",
+		"releaseInfo": "2011",
+		"genres": [
+			"Top Gear",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt1628033:0:44",
+				"title": "Top Gear: India Special",
+				"season": 1,
+				"episode": 1,
+				"released": "2011-12-28T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt1628033/0/44/w780.jpg",
+				"overview": "An official 'trade mission' across India in three classic British cars, complete with a disastrous trouser-press demonstration and a leaking party train."
+			}
+		]
+	}
+}

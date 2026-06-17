@@ -1,0 +1,28 @@
+{
+	"meta": {
+		"id": "tgspec-gt-eurocrash",
+		"type": "series",
+		"name": "The Grand Tour: Eurocrash",
+		"poster": "https://episodes.metahub.space/tt5712554/5/2/w780.jpg",
+		"posterShape": "landscape",
+		"background": "https://images.metahub.space/background/medium/tt5712554/img",
+		"logo": "https://images.metahub.space/logo/medium/tt1628033/img",
+		"description": "A 1,400-mile dash across Central and Eastern Europe — Poland, Slovakia, Hungary and Slovenia — in cheap fast estates.",
+		"releaseInfo": "2023",
+		"genres": [
+			"The Grand Tour",
+			"Specials"
+		],
+		"videos": [
+			{
+				"id": "tt5712554:5:2",
+				"title": "The Grand Tour: Eurocrash",
+				"season": 1,
+				"episode": 1,
+				"released": "2023-06-16T00:00:00.000Z",
+				"thumbnail": "https://episodes.metahub.space/tt5712554/5/2/w780.jpg",
+				"overview": "A 1,400-mile dash across Central and Eastern Europe — Poland, Slovakia, Hungary and Slovenia — in cheap fast estates."
+			}
+		]
+	}
+}
